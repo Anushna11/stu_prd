@@ -1,0 +1,10 @@
+artifact_location: file:///D:/New/mlruns/894255997605559116/models/m-90da50862914476a976479c9d74fb3a4/artifacts
+creation_timestamp: 1753331930996
+experiment_id: '894255997605559116'
+last_updated_timestamp: 1753331948578
+model_id: m-90da50862914476a976479c9d74fb3a4
+model_type: null
+name: score_predictor
+source_run_id: d4b7f18faf0c4e19a51d6e0ada92e078
+status: 2
+status_message: null

@@ -1,0 +1,6 @@
+artifact_location: file:///D:/New/mlruns/894255997605559116
+creation_time: 1753331929776
+experiment_id: '894255997605559116'
+last_update_time: 1753331929776
+lifecycle_stage: active
+name: score_predictor

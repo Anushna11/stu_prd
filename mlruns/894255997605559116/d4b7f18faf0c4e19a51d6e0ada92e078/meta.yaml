@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/New/mlruns/894255997605559116/d4b7f18faf0c4e19a51d6e0ada92e078/artifacts
+end_time: 1753331948708
+entry_point_name: ''
+experiment_id: '894255997605559116'
+lifecycle_stage: active
+run_id: d4b7f18faf0c4e19a51d6e0ada92e078
+run_name: first run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753331930479
+status: 3
+tags: []
+user_id: DELL
